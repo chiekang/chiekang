@@ -19,7 +19,6 @@ Assistant Professor of Economics @ Fu Jen Catholic University · Taipei, Taiwan
 - 💼 曾任 **Squared Advisory Services** 亞洲區負責人、**ADS Securities Hong Kong** 亞洲區 CEO
 - 🌱 **Climate Fresk（氣候拼圖）台灣國家代表**（2023 年 12 月起），已帶領逾 100 場工作坊
 - 🤝 上海理財週刊傳媒國際資深顧問、moneyfest 籌委會副理事長
-- 🏃 輔大跑步社團「**聖騎士**」領隊
 
 ## 🔭 目前在做的事
 
